@@ -1,0 +1,22 @@
+# Java / Maven
+target/
+*.class
+*.jar
+*.war
+*.log
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# IDE / OS（.vscode/tasks.json 为项目的一键启动任务，特意保留）
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# 运行时产物
+scripts/.pids/
+scripts/logs/
+uploads/

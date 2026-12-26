@@ -1,0 +1,32 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "启动项目",
+      "type": "shell",
+      "command": "powershell.exe",
+      "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}\\scripts\\start.ps1"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "presentation": { "reveal": "always", "panel": "shared", "clear": true },
+      "problemMatcher": [],
+      "group": { "kind": "build", "isDefault": true },
+      "detail": "一键启动后端 8080 + 前端 5173（Ctrl+Shift+B）"
+    },
+    {
+      "label": "停止项目",
+      "type": "shell",
+      "command": "powershell.exe",
+      "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}\\scripts\\stop.ps1"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "presentation": { "reveal": "always", "panel": "shared", "clear": true },
+      "problemMatcher": [],
+      "detail": "停止前后端进程"
+    },
+    {
+      "label": "重启项目",
+      "dependsOn": ["停止项目", "启动项目"],
+      "dependsOrder": "sequence",
+      "problemMatcher": []
+    }
+  ]
+}
